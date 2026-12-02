@@ -1,6 +1,6 @@
 # ASTERIx-CAESar CSP-CAES Techno-Economic Simulator
 
-**Version 1.0.0**
+**Version 1.0.1**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -62,7 +62,7 @@ The user specifies the rated electrical output, compressor electrical power, TES
 
 ## Input data and sources
 
-The `data/` directory contains the electricity price and solar resource files used by the model. The electricity price scenarios refer to 2025 and are expressed in USD/MWh, as indicated in the supplied data headers.
+The `data/` directory contains the electricity price and solar resource files used by the model (corrected to local time in version 1.0.1). The electricity price scenarios refer to 2025 and are expressed in USD/MWh, as indicated in the supplied data headers.
 
 | Geographical case | Electricity data source | Price representation |
 | --- | --- | --- |
