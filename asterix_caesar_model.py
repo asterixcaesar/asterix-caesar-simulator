@@ -54,7 +54,7 @@ if hasattr(getattr(pd.options, "future", None), "infer_string"):
 pd.options.mode.string_storage = "python"
 
 # Model assumptions ----------------------------------------------------------
-MODEL_VERSION = "1.0.0"
+MODEL_VERSION = "1.0.1"
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data" if (BASE_DIR / "data").is_dir() else BASE_DIR
 PROJECT_CURRENCY = "USD"

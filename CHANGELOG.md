@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — Data correction
+
+- Corrected solar irradiance timestamps to local time to ensure temporal alignment with electricity price data.
+
 ## 1.0.0 — Initial public release
 
 - Preliminary techno-economic assessment of hybrid CSP–CAES plants.

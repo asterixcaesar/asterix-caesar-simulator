@@ -1,6 +1,6 @@
 # Model methodology and limitations
 
-This document describes the simplified CSP-CAES simulation model implemented in the ASTERIx-CAESar techno-economic assessment tool (version 1.0.0). The model evaluates a fixed plant design over a representative year, optimizes hourly operation and estimates financial performance. It is intended for preliminary screening rather than detailed component design or investment appraisal.
+This document describes the simplified CSP-CAES simulation model implemented in the ASTERIx-CAESar techno-economic assessment tool (version 1.0.1). The model evaluates a fixed plant design over a representative year, optimizes hourly operation and estimates financial performance. It is intended for preliminary screening rather than detailed component design or investment appraisal.
 
 The Streamlit application and the standalone Python interface use the same simulation engine, [`asterix_caesar_model.py`](../asterix_caesar_model.py). The source code contains the exact coefficients, cost correlations and mathematical constraints. Input data sources and installation instructions are described in the [README](../README.md). The scientific background is provided in the [references](#references) below.
 
